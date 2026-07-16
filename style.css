@@ -1,0 +1,132 @@
+/* --- 1. RESET Y HIGIENE DE CAJA --- */
+* {
+    box-sizing: border-box; /* Fundamental para evitar deformaciones */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    /* Color azul muy oscuro de fondo global */
+    background-color: #1a1b26; 
+    font-family: 'DM Sans', sans-serif;
+    display: flex;
+    justify-content: center; /* Centra el emulador en la pantalla */
+    padding: 20px;
+}
+
+/* --- 2. EMULADOR MÓVIL --- */
+.mobile-emulator {
+    width: 100%;
+    max-width: 512px; /* Límite pedido por el profesor */
+    background-color: #232742; /* Azul clásico de fondo Discord Mobile */
+    border-radius: 12px;
+    overflow: hidden; /* Evita que el contenido se salga de las esquinas curvas */
+    padding-bottom: 40px;
+}
+
+/* --- 3. SECCIÓN HERO --- */
+.hero-banner {
+    width: 100%;
+    display: block;
+}
+
+.hero-content {
+    padding: 20px 30px;
+    text-align: center;
+}
+
+.hero-title {
+    font-family: 'Sigmar', cursive;
+    color: white;
+    font-size: 26px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.hero-desc {
+    color: #e0e0e0;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* --- 4. BOTONES --- */
+.hero-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn {
+    width: 100%;
+    padding: 15px;
+    border-radius: 30px; /* Bordes de píldora */
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.btn-white {
+    background-color: white;
+    color: #232742;
+}
+
+.btn-blue {
+    background-color: #5865F2; /* Blurple oficial de Discord */
+    color: white;
+}
+
+/* --- 5. TARJETAS Y POSICIONAMIENTO ABSOLUTO (BONUS) --- */
+.cards-section {
+    padding: 20px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px; /* Espacio entre tarjetas para que los íconos no choquen */
+}
+
+.card {
+    /* CRÍTICO: Reference point para los iconos flotantes */
+    position: relative; 
+    
+    /* BONUS: Gradiente sutil en las tarjetas en vez de un color sólido */
+    background: linear-gradient(145deg, #6b75ff 0%, #5865F2 100%);
+    border-radius: 20px;
+    padding: 40px 20px 20px; /* Padding top alto para dejar espacio al ícono */
+    color: white;
+}
+
+.card-title {
+    font-family: 'Sigmar', cursive;
+    font-size: 22px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.card-text {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.card-img {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+}
+
+/* BONUS: EL ÍCONO FLOTANTE CENTRADO */
+.floating-icon {
+    position: absolute; /* Se desconecta del flujo de la tarjeta */
+    top: 0;
+    left: 20%; /* Alineado hacia la izquierda pero con margen */
+    
+    /* Magia pura: traslada el 50% de SU propio tamaño hacia arriba y a la izquierda */
+    transform: translate(-50%, -50%); 
+    
+    width: 60px; /* Tamaño controlado para que no se vea gigante */
+    z-index: 10;
+}
